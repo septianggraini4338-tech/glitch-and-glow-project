@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitch and Glow | Coding with Style, Living in Future</title>
+    <style>
+        :root {
+            --neon-blue: #00f3ff;
+            --neon-pink: #ff00ff;
+            --bg-dark: #0a0a0c;
+            --text-light: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(10, 10, 12, 0.8), rgba(10, 10, 12, 0.8)),
+                        url('https://via.placeholder.com/1920x1080'); /* Ganti dengan gambar neon PDF */
+            background-size: cover;
+            border-bottom: 2px solid var(--neon-blue);
+        }
+
+        .glitch {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--neon-blue);
+            text-shadow: 2px 2px var(--neon-pink);
+            margin: 0;
+        }
+
+        .tagline {
+            font-style: italic;
+            color: var(--neon-pink);
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+            border-left: 3px solid var(--neon-pink);
+            padding-left: 20px;
+        }
+
+        h2 {
+            color: var(--neon-blue);
+            text-transform: uppercase;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: #16161a;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .opinion-card {
+            background: #1a1a20;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+
+        .opinion-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 15px var(--neon-blue);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #333;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li::before {
+            content: ">> ";
+            color: var(--neon-pink);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="glitch">Glitch & Glow</h1>
+        <p class="tagline">Coding with Style, Living in Future</p>
+        <p>Tema: Teknologi dan Gaya Hidup Futuristik</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="editorial">
+            <h2>Anggota Kelompok 7 & Redaksi</h2>
+            <div class="team-grid">
+                <div><strong>Candra Risky S.</strong><br>Author & Chief Editor</div>
+                <div><strong>Rafi Maulana</strong><br>Author & Ketua Redaksi</div>
+                <div><strong>Nova Fitri F.</strong><br>Editor Bahasa</div>
+                <div><strong>Ranti Hardianti</strong><br>Editor Isi</div>
+                <div><strong>Septi Anggraini</strong><br>Layout & Desain</div>
+            </div>
+        </section>
+
+        <section id="main-article">
+            <h2>Identitas di Era Digital</h2>
+            <p>Perkembangan teknologi digital tidak hanya mengubah cara manusia beraktivitas, tetapi juga membentuk identitas diri. Glitch merepresentasikan ketidaksempurnaan sistem, sementara Glow mencerminkan sisi estetika dan kemajuan teknologi.</p>
+            <p>Glitch & Glow mengajarkan bahwa identitas digital tidak harus sempurna; kombinasi kekurangan dan kelebihanlah yang membuat setiap individu unik.</p>
+        </section>
+
+        <section id="opinions">
+            <h2>Perspektif Digital (Opini)</h2>
+            
+            <div class="opinion-card">
+                <h3>Hidup Terlalu Digital?</h3>
+                <p><em>Oleh: Candra Risky Syafri Al Haditsi</em></p>
+                <p>Penting untuk menggunakan teknologi secara bijak agar kehidupan tetap seimbang antara dunia layar dan interaksi langsung.</p>
+            </div>
+
+            <div class="opinion-card">
+                <h3>Teknologi: Membantu atau Mengganggu?</h3>
+                <p><em>Oleh: Ranti Rahadianti Rahayu</em></p>
+                <p>Glow mencerminkan manfaat, sedangkan glitch muncul sebagai distraksi. Penggunaan yang tepat menentukan hasil akhirnya.</p>
+            </div>
+
+            <div class="opinion-card">
+                <h3>Glitch dalam Kehidupan Nyata</h3>
+                <p><em>Oleh: Nova Fitri Farliani</em></p>
+                <p>Menerima kesalahan dan kegagalan sebagai bagian dari proses perkembangan manusia.</p>
+            </div>
+        </section>
+
+        <section id="features">
+            <h2>Feature: Setup Meja Coding</h2>
+            <p>Workspace sekarang menjadi bentuk ekspresi diri yang menggabungkan ergonomi dan suasana futuristik.</p>
+            <ul class="feature-list">
+                <li>Lampu RGB atau Neon untuk fokus</li>
+                <li>Meja minimalis dan modular</li>
+                <li>Manajemen kabel yang rapi</li>
+                <li>Aksesori digital dan art prints</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Glitch and Glow Magazine | Kelompok 7</p>
+        <p>Inspirasi dari: Wired, The Verge, & Interaction Design Foundation</p>
+    </footer>
+
+</body>
+</html>
